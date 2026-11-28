@@ -19,3 +19,6 @@ __pycache__/
 
 Claude outputs/
 *.patch
+
+# Archify diagram sources and receipts
+.archify/

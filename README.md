@@ -6,6 +6,9 @@ Chart: recall versus alerts (the rules are one point), below.
 
 **New to AML?** Read the [Plain-English explainer](docs/EXPLAINED.md).
 
+![Architecture](docs/architecture.png)
+[Open the interactive diagram](https://coachuttam.github.io/aml-ibm-experiment/architecture.html)
+
 ![Recall versus alerts](results/ibm_recall_vs_alerts.png)
 
 ## IBM AML benchmark
@@ -13,10 +16,6 @@ Chart: recall versus alerts (the rules are one point), below.
 The same rules-versus-model question on the public IBM AML dataset (HI-Small, 5.08M transactions, 5,177 laundering). Code is in `src/ibm/`; the full report is `results/ibm_compare.md`. Temporal split 60/20/20 by time; the threshold and class weight are chosen on validation. Numbers are for the **test** period (base rate 0.18%).
 
 **Headline:** the LightGBM ranking model matches the rules' recall (28.3%) with **715 alerts instead of 167,778**, and at the rules' budget of 167,778 alerts it finds **97.8%** of laundering.
-
-![IBM pipeline (this repo)](docs/ibm_architecture.png)
-
-*IBM pipeline (this repo)*
 
 | System | Alerts | Precision | Recall | Minority F1 | PR-AUC | Precision@100 |
 |---|---|---|---|---|---|---|
